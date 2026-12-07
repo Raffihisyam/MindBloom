@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MindBloom — Early Prevention of Mental Health Problems</title>
+  <meta name="description" content="MindBloom: an interactive guide to recognising early warning signs and preventing mental health problems, with breathing exercises, calming sounds and a relaxing mini-game." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌱</text></svg>" />
+</head>
+<body>
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <a href="#home" class="logo">🌱 Mind<span>Bloom</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#learn">Learn</a>
+      <a href="#signs">Warning Signs</a>
+      <a href="#check">Self-Check</a>
+      <a href="#relax">Relax Zone</a>
+      <a href="#journal">Mood Journal</a>
+      <a href="#help">Get Help</a>
+    </nav>
+    <button class="theme-btn" id="themeBtn" aria-label="Toggle dark mode">🌙</button>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-text reveal">
+      <p class="eyebrow">Early Prevention · Mental Health Awareness</p>
+      <h1>Take care of your mind <em>before</em> it asks for help.</h1>
+      <p class="lead">Mental health problems are easier to manage when caught early. MindBloom helps you understand the signs, check in with yourself, and practise small habits that keep your mind healthy.</p>
+      <div class="hero-buttons">
+        <a href="#check" class="btn btn-primary">Start a Self-Check</a>
+        <a href="#relax" class="btn btn-ghost">Go to Relax Zone →</a>
+      </div>
+      <p class="quote" id="quote">“You don't have to control your thoughts. You just have to stop letting them control you.”</p>
+      <button class="link-btn" id="newQuote">↻ Another affirmation</button>
+    </div>
+    <div class="hero-art reveal" aria-hidden="true">
+      <div class="blob b1"></div>
+      <div class="blob b2"></div>
+      <div class="blob b3"></div>
+      <div class="hero-emoji">🧘</div>
+    </div>
+  </section>
+
+  <!-- ===== STATS ===== -->
+  <section class="stats">
+    <div class="stat reveal">
+      <span class="num" data-target="970">0</span><span class="unit">M+</span>
+      <p>people worldwide were living with a mental disorder in 2019 (WHO, 2022).</p>
+    </div>
+    <div class="stat reveal">
+      <span class="num" data-target="1">0</span><span class="unit">in 7</span>
+      <p>adolescents aged 10–19 experience a mental disorder (WHO, 2024).</p>
+    </div>
+    <div class="stat reveal">
+      <span class="num" data-target="50">0</span><span class="unit">%</span>
+      <p>of mental health conditions start by age 14 — most go undetected (WHO, 2024).</p>
+    </div>
+  </section>
+
+  <!-- ===== LEARN ===== -->
+  <section class="section" id="learn">
+    <div class="section-head reveal">
+      <p class="eyebrow">Understand</p>
+      <h2>What is early prevention?</h2>
+      <p>Mental health is a state of well-being that lets us cope with stress, learn well, work well and contribute to our community (WHO, 2022). Early prevention means noticing changes early and building protective habits <strong>before</strong> problems become severe.</p>
+    </div>
+
+    <div class="tabs reveal">
+      <div class="tab-buttons" role="tablist">
+        <button class="tab-btn active" data-tab="t1">Why it matters</button>
+        <button class="tab-btn" data-tab="t2">Risk factors</button>
+        <button class="tab-btn" data-tab="t3">Protective factors</button>
+      </div>
+      <div class="tab-panel active" id="t1">
+        <p>Untreated mental health problems can affect sleep, studies, relationships and physical health. When support comes early, recovery is usually faster and the chance of a condition getting worse is lower. Simple habits — sleep, movement, connection and talking openly — are powerful tools for prevention.</p>
+      </div>
+      <div class="tab-panel" id="t2">
+        <ul class="check-list">
+          <li>Long-term academic or work pressure</li>
+          <li>Poor sleep and irregular routines</li>
+          <li>Loneliness, bullying or social isolation</li>
+          <li>Excessive social media use and comparison</li>
+          <li>Traumatic or stressful life events</li>
+          <li>Substance use (alcohol, drugs)</li>
+        </ul>
+      </div>
+      <div class="tab-panel" id="t3">
+        <ul class="check-list good">
+          <li>Supportive friends and family</li>
+          <li>Regular sleep (7–9 hours for adults)</li>
+          <li>Physical activity a few times a week</li>
+          <li>Healthy coping skills: journaling, breathing, hobbies</li>
+          <li>Knowing where and how to ask for help</li>
+          <li>Sense of purpose and belonging</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="sub-title reveal">6 daily habits for a healthier mind <small>(tap a card to flip)</small></h3>
+    <div class="flip-grid">
+      <div class="flip-card reveal"><div class="flip-inner">
+        <div class="flip-front"><span>😴</span><h4>Sleep well</h4></div>
+        <div class="flip-back"><p>Keep a consistent bedtime and put screens away 30–60 minutes before sleep.</p></div>
+      </div></div>
+      <div class="flip-card reveal"><div class="flip-inner">
+        <div class="flip-front"><span>🏃</span><h4>Move your body</h4></div>
+        <div class="flip-back"><p>Even a 20-minute walk can lift your mood and reduce stress hormones.</p></div>
+      </div></div>
+      <div class="flip-card reveal"><div class="flip-inner">
+        <div class="flip-front"><span>🤝</span><h4>Stay connected</h4></div>
+        <div class="flip-back"><p>Talk to someone you trust every day — a message or call counts.</p></div>
+      </div></div>
+      <div class="flip-card reveal"><div class="flip-inner">
+        <div class="flip-front"><span>📵</span><h4>Digital detox</h4></div>
+        <div class="flip-back"><p>Set time limits on social media and unfollow accounts that make you feel worse.</p></div>
+      </div></div>
+      <div class="flip-card reveal"><div class="flip-inner">
+        <div class="flip-front"><span>🥗</span><h4>Eat & hydrate</h4></div>
+        <div class="flip-back"><p>Regular, balanced meals and enough water keep your energy and mood stable.</p></div>
+      </div></div>
+      <div class="flip-card reveal"><div class="flip-inner">
+        <div class="flip-front"><span>✍️</span><h4>Name your feelings</h4></div>
+        <div class="flip-back"><p>Writing down how you feel helps your brain process emotions instead of bottling them up.</p></div>
+      </div></div>
+    </div>
+  </section>
+
+  <!-- ===== WARNING SIGNS ===== -->
+  <section class="section alt" id="signs">
+    <div class="section-head reveal">
+      <p class="eyebrow">Recognise</p>
+      <h2>Early warning signs</h2>
+      <p>Everyone has bad days. But if several of these signs last <strong>two weeks or more</strong>, it may be time to reach out. Click the signs you've noticed lately.</p>
+    </div>
+    <div class="signs-grid" id="signsGrid">
+      <button class="sign">😞 Feeling sad or empty most of the day</button>
+      <button class="sign">😶 Losing interest in things you used to enjoy</button>
+      <button class="sign">🛌 Sleeping much more or much less</button>
+      <button class="sign">🍽️ Big changes in appetite</button>
+      <button class="sign">😰 Constant worry or feeling on edge</button>
+      <button class="sign">🚪 Withdrawing from friends and family</button>
+      <button class="sign">🧠 Trouble concentrating or remembering</button>
+      <button class="sign">😤 Unusual irritability or anger</button>
+      <button class="sign">🔋 Feeling tired all the time</button>
+      <button class="sign">📉 Grades or performance dropping</button>
+    </div>
+    <div class="signs-feedback reveal" id="signsFeedback">Select the signs that apply to you.</div>
+  </section>
+
+  <!-- ===== SELF-CHECK ===== -->
+  <section class="section" id="check">
+    <div class="section-head reveal">
+      <p class="eyebrow">Reflect</p>
+      <h2>Quick well-being self-check</h2>
+      <p>Over the <strong>last 2 weeks</strong>, how often have you experienced the following? This is a reflection tool, <strong>not a medical diagnosis</strong>.</p>
+    </div>
+    <div class="quiz card reveal" id="quiz">
+      <div class="progress"><div class="progress-bar" id="progressBar"></div></div>
+      <p class="q-count" id="qCount">Question 1 of 8</p>
+      <h3 class="q-text" id="qText"></h3>
+      <div class="q-options" id="qOptions"></div>
+      <div class="quiz-nav">
+        <button class="btn btn-ghost small" id="prevQ">← Back</button>
+      </div>
+    </div>
+    <div class="quiz-result card hidden" id="quizResult">
+      <div class="result-meter"><div class="result-fill" id="resultFill"></div></div>
+      <h3 id="resultTitle"></h3>
+      <p id="resultText"></p>
+      <ul id="resultTips" class="check-list good"></ul>
+      <button class="btn btn-primary" id="retakeQuiz">Retake self-check</button>
+    </div>
+  </section>
+
+  <!-- ===== RELAX ZONE ===== -->
+  <section class="section alt" id="relax">
+    <div class="section-head reveal">
+      <p class="eyebrow">Recharge</p>
+      <h2>Relax Zone</h2>
+      <p>Take a short break. Breathe, listen to calming sounds, or play a gentle game.</p>
+    </div>
+
+    <div class="relax-grid">
+      <!-- Breathing -->
+      <div class="card breathing reveal">
+        <h3>🌬️ Guided Breathing</h3>
+        <div class="breath-modes">
+          <button class="chip active" data-mode="box">Box 4-4-4-4</button>
+          <button class="chip" data-mode="478">4-7-8 Relax</button>
+          <button class="chip" data-mode="calm">Calm 5-5</button>
+        </div>
+        <div class="breath-stage">
+          <div class="breath-circle" id="breathCircle">
+            <span id="breathText">Ready?</span>
+            <small id="breathCount"></small>
+          </div>
+        </div>
+        <p class="muted center" id="breathCycles">Cycles completed: 0</p>
+        <button class="btn btn-primary" id="breathBtn">Start breathing</button>
+      </div>
+
+      <!-- Sound mixer -->
+      <div class="card mixer reveal">
+        <h3>🎧 Calming Sound Mixer</h3>
+        <p class="muted">Mix your own relaxing soundscape. All sounds are generated live in your browser.</p>
+        <div class="sound-list">
+          <div class="sound" data-sound="rain">
+            <button class="sound-btn">🌧️</button>
+            <div><strong>Rain</strong><input type="range" min="0" max="100" value="50" /></div>
+          </div>
+          <div class="sound" data-sound="ocean">
+            <button class="sound-btn">🌊</button>
+            <div><strong>Ocean waves</strong><input type="range" min="0" max="100" value="50" /></div>
+          </div>
+          <div class="sound" data-sound="pad">
+            <button class="sound-btn">🎹</button>
+            <div><strong>Soft ambient music</strong><input type="range" min="0" max="100" value="40" /></div>
+          </div>
+          <div class="sound" data-sound="birds">
+            <button class="sound-btn">🐦</button>
+            <div><strong>Forest birds</strong><input type="range" min="0" max="100" value="40" /></div>
+          </div>
+          <div class="sound" data-sound="chimes">
+            <button class="sound-btn">🎐</button>
+            <div><strong>Wind chimes</strong><input type="range" min="0" max="100" value="40" /></div>
+          </div>
+        </div>
+        <div class="timer-row">
+          <label for="sleepTimer">Stop after</label>
+          <select id="sleepTimer">
+            <option value="0">No timer</option>
+            <option value="5">5 minutes</option>
+            <option value="15">15 minutes</option>
+            <option value="30">30 minutes</option>
+          </select>
+          <button class="btn btn-ghost small" id="stopAll">Stop all</button>
+        </div>
+      </div>
+
+      <!-- Bubble game -->
+      <div class="card game reveal">
+        <div class="game-head">
+          <h3>🫧 Calm Bubbles</h3>
+          <div class="game-stats"><span>Popped: <b id="popCount">0</b></span><span>Best: <b id="bestCount">0</b></span></div>
+        </div>
+        <p class="muted">Pop the floating bubbles slowly. Each bubble carries a kind thought. There's no losing — just breathe and play.</p>
+        <div class="canvas-wrap">
+          <canvas id="bubbleCanvas"></canvas>
+          <div class="game-overlay" id="gameOverlay">
+            <button class="btn btn-primary" id="startGame">▶ Play</button>
+          </div>
+        </div>
+        <p class="kind-thought" id="kindThought">&nbsp;</p>
+      </div>
+
+      <!-- Grounding -->
+      <div class="card grounding reveal">
+        <h3>🖐️ 5-4-3-2-1 Grounding</h3>
+        <p class="muted">Feeling anxious? Bring yourself back to the present moment using your senses.</p>
+        <div class="ground-step" id="groundStep">
+          <span class="ground-num" id="groundNum">5</span>
+          <p id="groundText">things you can <b>see</b> around you.</p>
+        </div>
+        <div class="ground-dots" id="groundDots"></div>
+        <button class="btn btn-primary" id="groundNext">I found them →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MOOD JOURNAL ===== -->
+  <section class="section" id="journal">
+    <div class="section-head reveal">
+      <p class="eyebrow">Track</p>
+      <h2>Mood Journal</h2>
+      <p>Tracking your mood helps you notice patterns early. Entries are saved only in <strong>your browser</strong> — nothing is sent anywhere.</p>
+    </div>
+    <div class="journal-grid">
+      <div class="card reveal">
+        <h3>How are you feeling today?</h3>
+        <div class="mood-picker" id="moodPicker">
+          <button data-mood="5" title="Great">😄</button>
+          <button data-mood="4" title="Good">🙂</button>
+          <button data-mood="3" title="Okay">😐</button>
+          <button data-mood="2" title="Low">😔</button>
+          <button data-mood="1" title="Awful">😢</button>
+        </div>
+        <textarea id="moodNote" rows="3" maxlength="200" placeholder="What's on your mind? (optional)"></textarea>
+        <button class="btn btn-primary" id="saveMood">Save entry</button>
+      </div>
+      <div class="card reveal">
+        <div class="journal-head">
+          <h3>Your last 7 entries</h3>
+          <button class="link-btn" id="clearMood">Clear all</button>
+        </div>
+        <div class="mood-chart" id="moodChart"></div>
+        <ul class="mood-list" id="moodList"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HELP ===== -->
+  <section class="section alt" id="help">
+    <div class="section-head reveal">
+      <p class="eyebrow">Reach out</p>
+      <h2>Asking for help is a sign of strength</h2>
+      <p>If you're struggling, talk to someone you trust, a school counsellor, or a mental health professional.</p>
+    </div>
+    <div class="help-grid">
+      <div class="card help-card reveal">
+        <span class="help-icon">📞</span>
+        <h4>SEJIWA (Indonesia)</h4>
+        <p>Free psychological support line by the Ministry of Health.</p>
+        <a class="help-link" href="tel:119">Call 119 ext. 8</a>
+      </div>
+      <div class="card help-card reveal">
+        <span class="help-icon">🚑</span>
+        <h4>Emergency</h4>
+        <p>If you or someone else is in immediate danger, contact emergency services.</p>
+        <a class="help-link" href="tel:112">Call 112</a>
+      </div>
+      <!-- <div class="card help-card reveal">
+        <span class="help-icon">🌍</span>
+        <h4>Find a Helpline</h4>
+        <p>Free, confidential helplines in over 130 countries.</p>
+        <a class="help-link" href="https://findahelpline.com" target="_blank" rel="noopener">findahelpline.com ↗</a>
+      </div> -->
+      <div class="card help-card reveal">
+        <span class="help-icon">🏫</span>
+        <h4>Campus Counselling</h4>
+        <p>Most universities offer free counselling services for students. Ask your faculty or student affairs office.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== REFERENCES ===== -->
+  <section class="section" id="references">
+    <div class="section-head reveal">
+      <p class="eyebrow">Sources</p>
+      <h2>References</h2>
+    </div>
+    <ol class="refs reveal">
+      <li>World Health Organization. (2022, June 17). <em>Mental health: Strengthening our response</em> [Fact sheet]. <a href="https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response" target="_blank" rel="noopener">who.int</a></li>
+      <li>World Health Organization. (2024, October 10). <em>Mental health of adolescents</em> [Fact sheet]. <a href="https://www.who.int/news-room/fact-sheets/detail/adolescent-mental-health" target="_blank" rel="noopener">who.int</a></li>
+      <li>World Health Organization. (2022). <em>World mental health report: Transforming mental health for all</em>. <a href="https://www.who.int/publications/i/item/9789240049338" target="_blank" rel="noopener">who.int</a></li>
+      <li>National Institute of Mental Health. (n.d.). <em>Caring for your mental health</em>. <a href="https://www.nimh.nih.gov/health/topics/caring-for-your-mental-health" target="_blank" rel="noopener">nimh.nih.gov</a></li>
+      <li>Kementerian Kesehatan RI. (n.d.). <em>Layanan SEJIWA 119 ext. 8</em>. <a href="https://www.kemkes.go.id" target="_blank" rel="noopener">kemkes.go.id</a></li>
+    </ol>
+  </section>
+
+  <footer class="footer">
+    <p>🌱 <strong>MindBloom</strong> — Final project for <em>Digital Research Literacy</em>.</p>
+    <p class="muted small-text">This website is for educational purposes and does not replace professional diagnosis or treatment.</p>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+  <div class="toast" id="toast"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
